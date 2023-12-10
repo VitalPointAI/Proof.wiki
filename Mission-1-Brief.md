@@ -2,15 +2,25 @@
 
 ## Mission Objective:
 
-Create a data hosting platform capable of issuing identities to users, and allowing those users to upload data such that it is linked with certainty to that user
+Create a data-centric security (DCS) platform that enables entities (people and things) to upload data objects described by relevant attributes and programmable policies that enable that data to regulate data access and provide data provenance and authenticity guarantees when subsequently retrieved and used.
   
 ### Supporting Objectives
 
-1. Create a mechanism for dynamically creating accounts for members of an active directory, and associating those accounts with those users.
+1. Create a mechanism for dynamically creating NEAR implicit accounts for members of an active directory
+   * Must associate/link the implicit account to the member active directory identity
+   * Must be able to store, retrieve, and update securely
+   * Must maintain awareness of all implicit accounts that have been associated with an identity
    * Should mint an identity NFT and issue it to the created account, including all information required by SAML 
 2. Create a log-in flow for users to enter the application using a Microsoft account (linked to their AD entry) 
-3. Create a mechanism for data upload, which looks for a resource to upload the data to, and if it doesn't exist, creates one dynamically. 
-   * Should mint a data NFT upon upload which links the uploading user to that data.
-4. Create an ability to reference / pull that data from an API to embed in external applications.  
+3. Create a mechanism for data upload (C)
+   * Provides user a choice of supported storage options
+   * Able to dynamically create a storage resource if doesn't currently exist
+   * Mints a data attribute NFT on upload that includes relevant metadata such as data steward (linking data to entity that provides it)
+   * Minimum attributes should be the 10 attributes required for potential SABRE integration
+4. Create ability to interact with (RUD) that data via managed API
+   * GraphQL endpoint
+   * Endpoint authentication managed by a data access NFT that specifies parameters of data use (e.g., time)
+   * RUD access/rights controlled by relevant endpoints/policies/NFT based attribute access controls
+
 
 Requirement details should follow
