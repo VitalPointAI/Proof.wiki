@@ -17,10 +17,12 @@ Create a data-centric security (DCS) platform that enables entities (people and 
    * Able to dynamically create a storage resource if doesn't currently exist
    * Mints a data attribute NFT on upload that includes relevant metadata such as data steward (linking data to entity that provides it)
    * Minimum attributes should be the 10 attributes required for potential SABRE integration
+   * Includes an attribute that enables data verification (e.g. hash)
 4. Create ability to interact with (RUD) that data via managed API
    * GraphQL endpoint
    * Endpoint authentication managed by a data access NFT that specifies parameters of data use (e.g., time)
    * RUD access/rights controlled by relevant endpoints/policies/NFT based attribute access controls
+   * Provides a visible guarantee that data retrieved is identical to latest version of the data as submitted by its data steward
 
 
 Requirement details should follow
