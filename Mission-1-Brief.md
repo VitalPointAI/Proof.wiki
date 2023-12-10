@@ -10,7 +10,8 @@ Create a data-centric security (DCS) platform that enables entities (people and 
    * Must associate/link the implicit account to the member active directory identity
    * Must be able to store, retrieve, and update securely
    * Must maintain awareness of all implicit accounts that have been associated with an identity
-   * Should mint an identity NFT and issue it to the created account, including all information required by SAML 
+   * Should mint an identity NFT and issue it to the created account, including all information required by SAML
+   * Should provide ability to make the association public/private
 2. Create a log-in flow for users to enter the application using a Microsoft account (linked to their AD entry) 
 3. Create a mechanism for data upload (C)
    * Provides user a choice of supported storage options
